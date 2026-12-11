@@ -102,17 +102,16 @@ Compile the Java source files and run GrandDerby.java as the main application.
 
 Developed as part of Java Assignment #4 for the Mobile Web Developer program.
 
-Instructor: Mr. Lewis
+Instructor: Mr. Michael Lewis
 
 AI-assisted development and documentation: ChatGPT.
 
 ### Audio Credits
+All audio assets were sourced from Freesound.
 
-All audio assets were sourced from Pixabay.
-
-- Royal Baroque — The_Mountain
-- Horses Galloping Sound Effect — PWLPL
-- Large Crowd Applause — freesound_community
+- Royal Morning — alayan
+- Horse galloping and neighing — sheilaruiz6666
+- MLB Crowd Cheer — tylermyers1992
 ## 10. Conclusion
 
 The Grand Derby demonstrates the evolution of a console-based Java application into a multimedia web game, combining programming principles, creativity, and interactive design.
