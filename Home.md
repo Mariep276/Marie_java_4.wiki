@@ -106,8 +106,13 @@ Instructor: Mr. Lewis
 
 AI-assisted development and documentation: ChatGPT.
 
-Audio assets sourced from Pixabay.
+### Audio Credits
 
+All audio assets were sourced from Pixabay.
+
+- Royal Baroque — The_Mountain
+- Horses Galloping Sound Effect — PWLPL
+- Large Crowd Applause — freesound_community
 ## 10. Conclusion
 
 The Grand Derby demonstrates the evolution of a console-based Java application into a multimedia web game, combining programming principles, creativity, and interactive design.
